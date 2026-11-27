@@ -27,3 +27,20 @@ https://github.com/FaithLV/Spectabis/wiki/How-to-Report-an-Issue
 ### Bug Fixes
 Feel free to create pull requests with bug fixes on quality of life improvements.
 
+## Ficha del proyecto
+
+Interfaz de escritorio para PCSX2 escrita en C# con WPF.
+
+### Contenido
+
+- [Spectabis-WPF](./Spectabis-WPF), [Pipelines](./Pipelines).
+
+### Uso
+
+Revisa los archivos de entrada y las dependencias de cada carpeta antes de ejecutar el contenido.
+
+### Origen
+
+- [Repositorio de origen](https://github.com/miguelclaros23/Spectabis)
+- [Proyecto del que deriva](https://github.com/valters-tomsons/Spectabis)
+- Licencia de origen en [license.md](./license.md).
